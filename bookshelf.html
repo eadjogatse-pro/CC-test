@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookshelf — Your Name</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <button class="hamburger" aria-label="Open menu">&#9776;</button>
+  <div class="sidebar-overlay"></div>
+
+  <div class="site-wrapper">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1><a href="index.html">Your Name</a></h1>
+      </div>
+      <nav class="nav-section">
+        <a class="nav-item" href="index.html" data-key="1">Home <span class="key-hint">1</span></a>
+        <a class="nav-item" href="about.html" data-key="2">About <span class="key-hint">2</span></a>
+        <a class="nav-item" href="essays.html" data-key="3">Essays <span class="key-hint">3</span></a>
+        <a class="nav-item" href="ideas.html" data-key="4">Portfolio Ideas <span class="key-hint">4</span></a>
+        <a class="nav-item active" href="bookshelf.html" data-key="5">Bookshelf <span class="key-hint">5</span></a>
+      </nav>
+      <nav class="nav-section">
+        <span class="nav-section-label">Resources</span>
+        <a class="nav-item" href="#">Music</a>
+        <a class="nav-item" href="#">Videos</a>
+        <a class="nav-item" href="#">Podcasts</a>
+        <a class="nav-item" href="#">Learning</a>
+      </nav>
+      <nav class="nav-section">
+        <span class="nav-section-label">Stay in touch</span>
+        <a class="nav-item" href="#" data-contact>&#9993; Contact</a>
+        <a class="nav-item" href="#">Newsletter</a>
+        <a class="nav-item" href="#">Twitter</a>
+        <a class="nav-item" href="#">LinkedIn</a>
+      </nav>
+      <div class="theme-switcher">
+        <button class="theme-btn" data-theme="light">Light</button>
+        <button class="theme-btn" data-theme="dark">Dark</button>
+        <button class="theme-btn" data-theme="auto">Auto</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <h1>Bookshelf</h1>
+        <div class="page-count">42 books across 4 years</div>
+      </div>
+
+      <p class="bookshelf-intro">
+        A collection of books that have shaped my thinking. Books marked with <span style="color: var(--accent); font-weight: 700;">&#9670;</span> are "quake books" — ones that fundamentally shifted my worldview.
+      </p>
+
+      <!-- Quake Books -->
+      <div class="quake-section">
+        <h2><span class="quake-diamond">&#9670;</span> Quake Books</h2>
+        <ul class="quake-list">
+          <li>Thinking, Fast and Slow</li>
+          <li>Sapiens</li>
+          <li>The Innovator's Dilemma</li>
+          <li>Meditations</li>
+          <li>Zero to One</li>
+          <li>The Beginning of Infinity</li>
+        </ul>
+      </div>
+
+      <!-- Year Navigation -->
+      <div class="year-nav">
+        <button class="year-pill active" data-year="all">All</button>
+        <button class="year-pill" data-year="2026">2026</button>
+        <button class="year-pill" data-year="2025">2025</button>
+        <button class="year-pill" data-year="2024">2024</button>
+        <button class="year-pill" data-year="2023">2023</button>
+      </div>
+
+      <!-- Topic Filters -->
+      <div class="topic-filters">
+        <button class="topic-filter" data-topic="innovation">Innovation</button>
+        <button class="topic-filter" data-topic="philosophy">Philosophy</button>
+        <button class="topic-filter" data-topic="history">History</button>
+        <button class="topic-filter" data-topic="business">Business</button>
+        <button class="topic-filter" data-topic="science">Science</button>
+        <button class="topic-filter" data-topic="biography">Biography</button>
+        <button class="topic-filter" data-topic="fiction">Fiction</button>
+      </div>
+
+      <!-- 2026 -->
+      <div class="year-group" data-year="2026">
+        <h3>2026</h3>
+        <div class="year-meta">8 books &middot; Avg rating: 4.2</div>
+        <div class="book-grid">
+          <div class="book-card" data-topics="business innovation">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Founders</div>
+            <div class="book-author">Jimmy Soni</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Scout Mindset</div>
+            <div class="book-author">Julia Galef</div>
+          </div>
+          <div class="book-card" data-topics="science innovation">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Code Breaker</div>
+            <div class="book-author">Walter Isaacson</div>
+          </div>
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Amp It Up</div>
+            <div class="book-author">Frank Slootman</div>
+          </div>
+          <div class="book-card" data-topics="history">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Lessons of History</div>
+            <div class="book-author">Will &amp; Ariel Durant</div>
+          </div>
+          <div class="book-card" data-topics="innovation biography">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Elon Musk</div>
+            <div class="book-author">Walter Isaacson</div>
+          </div>
+          <div class="book-card" data-topics="fiction">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Project Hail Mary</div>
+            <div class="book-author">Andy Weir</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">How to Take Smart Notes</div>
+            <div class="book-author">S&ouml;nke Ahrens</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2025 -->
+      <div class="year-group" data-year="2025">
+        <h3>2025</h3>
+        <div class="year-meta">14 books &middot; Avg rating: 4.0</div>
+        <div class="book-grid">
+          <div class="book-card" data-topics="business innovation">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Zero to One</div>
+            <div class="book-author">Peter Thiel</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="history philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Sapiens</div>
+            <div class="book-author">Yuval Noah Harari</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Good to Great</div>
+            <div class="book-author">Jim Collins</div>
+          </div>
+          <div class="book-card" data-topics="science philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Beginning of Infinity</div>
+            <div class="book-author">David Deutsch</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="biography">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Shoe Dog</div>
+            <div class="book-author">Phil Knight</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Meditations</div>
+            <div class="book-author">Marcus Aurelius</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="business innovation">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Hard Thing About Hard Things</div>
+            <div class="book-author">Ben Horowitz</div>
+          </div>
+          <div class="book-card" data-topics="fiction">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Dune</div>
+            <div class="book-author">Frank Herbert</div>
+          </div>
+          <div class="book-card" data-topics="science">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Structure of Scientific Revolutions</div>
+            <div class="book-author">Thomas S. Kuhn</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Thinking, Fast and Slow</div>
+            <div class="book-author">Daniel Kahneman</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Innovator's Dilemma</div>
+            <div class="book-author">Clayton Christensen</div>
+            <div class="book-quake-badge">&#9670; QUAKE</div>
+          </div>
+          <div class="book-card" data-topics="history">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Silk Roads</div>
+            <div class="book-author">Peter Frankopan</div>
+          </div>
+          <div class="book-card" data-topics="business biography">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Steve Jobs</div>
+            <div class="book-author">Walter Isaacson</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Man's Search for Meaning</div>
+            <div class="book-author">Viktor Frankl</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2024 -->
+      <div class="year-group" data-year="2024">
+        <h3>2024</h3>
+        <div class="year-meta">12 books &middot; Avg rating: 3.9</div>
+        <div class="book-grid">
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">High Output Management</div>
+            <div class="book-author">Andrew S. Grove</div>
+          </div>
+          <div class="book-card" data-topics="history">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Fourth Turning</div>
+            <div class="book-author">Strauss &amp; Howe</div>
+          </div>
+          <div class="book-card" data-topics="innovation science">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Dream Machine</div>
+            <div class="book-author">M. Mitchell Waldrop</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Antifragile</div>
+            <div class="book-author">Nassim Nicholas Taleb</div>
+          </div>
+          <div class="book-card" data-topics="biography business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Everything Store</div>
+            <div class="book-author">Brad Stone</div>
+          </div>
+          <div class="book-card" data-topics="fiction">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Foundation</div>
+            <div class="book-author">Isaac Asimov</div>
+          </div>
+          <div class="book-card" data-topics="business innovation">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Blitzscaling</div>
+            <div class="book-author">Reid Hoffman</div>
+          </div>
+          <div class="book-card" data-topics="history">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Guns, Germs, and Steel</div>
+            <div class="book-author">Jared Diamond</div>
+          </div>
+          <div class="book-card" data-topics="science">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Selfish Gene</div>
+            <div class="book-author">Richard Dawkins</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Almanack of Naval Ravikant</div>
+            <div class="book-author">Eric Jorgenson</div>
+          </div>
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Measure What Matters</div>
+            <div class="book-author">John Doerr</div>
+          </div>
+          <div class="book-card" data-topics="biography">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Benjamin Franklin</div>
+            <div class="book-author">Walter Isaacson</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2023 -->
+      <div class="year-group" data-year="2023">
+        <h3>2023</h3>
+        <div class="year-meta">8 books &middot; Avg rating: 4.1</div>
+        <div class="book-grid">
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Lean Startup</div>
+            <div class="book-author">Eric Ries</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Atomic Habits</div>
+            <div class="book-author">James Clear</div>
+          </div>
+          <div class="book-card" data-topics="innovation biography">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Loonshots</div>
+            <div class="book-author">Safi Bahcall</div>
+          </div>
+          <div class="book-card" data-topics="history">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Rise and Fall of American Growth</div>
+            <div class="book-author">Robert J. Gordon</div>
+          </div>
+          <div class="book-card" data-topics="fiction">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Ender's Game</div>
+            <div class="book-author">Orson Scott Card</div>
+          </div>
+          <div class="book-card" data-topics="science">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Surely You're Joking, Mr. Feynman!</div>
+            <div class="book-author">Richard Feynman</div>
+          </div>
+          <div class="book-card" data-topics="business">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">The Psychology of Money</div>
+            <div class="book-author">Morgan Housel</div>
+          </div>
+          <div class="book-card" data-topics="philosophy">
+            <div class="book-cover-placeholder">&#128218;</div>
+            <div class="book-title">Range</div>
+            <div class="book-author">David Epstein</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        Design inspired by <a href="https://sj.land" target="_blank" rel="noopener">sj.land</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Contact Modal -->
+  <div class="modal-overlay">
+    <div class="modal">
+      <h2>Get in Touch</h2>
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary modal-cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </div>
+      </form>
+      <div class="form-success">
+        <p>&#10003; Message sent! Thank you for reaching out.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
