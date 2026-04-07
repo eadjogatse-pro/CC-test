@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning — Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <button class="hamburger" aria-label="Open menu">&#9776;</button>
+  <div class="sidebar-overlay"></div>
+
+  <div class="site-wrapper">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-mark">Y</div>
+        <h1><a href="index.html">Your Name</a></h1>
+      </div>
+      <nav class="nav-section">
+        <a class="nav-item" href="index.html" data-key="1"><span class="nav-icon">&#9679;</span> Home <span class="key-hint">1</span></a>
+        <a class="nav-item" href="about.html" data-key="2"><span class="nav-icon">&#9906;</span> About <span class="key-hint">2</span></a>
+        <a class="nav-item" href="essays.html" data-key="3"><span class="nav-icon">&#9998;</span> Essays <span class="key-hint">3</span></a>
+        <a class="nav-item" href="ideas.html" data-key="4"><span class="nav-icon">&#9670;</span> Portfolio Ideas <span class="key-hint">4</span></a>
+        <a class="nav-item" href="bookshelf.html" data-key="5"><span class="nav-icon">&#128218;</span> Bookshelf <span class="key-hint">5</span></a>
+      </nav>
+      <nav class="nav-section">
+        <span class="nav-section-label">Resources</span>
+        <a class="nav-item" href="music.html" data-key="6"><span class="nav-icon">&#9835;</span> Music <span class="key-hint">6</span></a>
+        <a class="nav-item" href="videos.html" data-key="7"><span class="nav-icon">&#9654;</span> Videos <span class="key-hint">7</span></a>
+        <a class="nav-item" href="podcasts.html" data-key="8"><span class="nav-icon">&#127908;</span> Podcasts <span class="key-hint">8</span></a>
+        <a class="nav-item active" href="learning.html" data-key="9"><span class="nav-icon">&#8734;</span> Learning <span class="key-hint">9</span></a>
+      </nav>
+      <nav class="nav-section">
+        <span class="nav-section-label">Stay in touch</span>
+        <a class="nav-item" href="#" data-contact><span class="nav-icon">&#9993;</span> Contact <span class="key-hint">/</span></a>
+        <a class="nav-item" href="#"><span class="nav-icon">&#10138;</span> Newsletter</a>
+        <a class="nav-item" href="#"><span class="nav-icon">&#10138;</span> Twitter</a>
+        <a class="nav-item" href="#"><span class="nav-icon">&#10138;</span> LinkedIn</a>
+      </nav>
+      <div class="theme-switcher">
+        <button class="theme-btn" data-theme="light">Light</button>
+        <button class="theme-btn" data-theme="dark">Dark</button>
+        <button class="theme-btn" data-theme="auto">Auto</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <h1>Learning</h1>
+        <div class="page-subtitle">Courses, tools, and resources for lifelong learners</div>
+      </div>
+
+      <div class="about-section">
+        <p>A living catalog of the courses, tutorials, platforms, and tools I've found genuinely useful for learning new skills. Not every resource makes the cut — only the ones I'd recommend without hesitation.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Online Courses</h2>
+        <p>Structured courses worth the investment of time. I only list ones I've personally completed and would take again.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Tools I Use Daily</h2>
+        <p>The software and systems that make my learning, writing, and thinking easier. Less a stack and more a carefully chosen set of instruments.</p>
+      </div>
+
+      <div class="about-section">
+        <h2>Topics</h2>
+        <div class="interest-tags">
+          <span class="interest-tag">Writing</span>
+          <span class="interest-tag">Design</span>
+          <span class="interest-tag">Programming</span>
+          <span class="interest-tag">AI &amp; ML</span>
+          <span class="interest-tag">Business</span>
+          <span class="interest-tag">Philosophy</span>
+          <span class="interest-tag">Productivity</span>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        Design inspired by <a href="https://sj.land" target="_blank" rel="noopener">sj.land</a> &middot; Built with care
+      </footer>
+    </main>
+  </div>
+
+  <div class="modal-overlay">
+    <div class="modal">
+      <h2>Get in Touch</h2>
+      <form class="contact-form">
+        <div class="form-group"><label for="contact-name">Name</label><input type="text" id="contact-name" placeholder="Your name" required></div>
+        <div class="form-group"><label for="contact-email">Email</label><input type="email" id="contact-email" placeholder="you@example.com" required></div>
+        <div class="form-group"><label for="contact-message">Message</label><textarea id="contact-message" placeholder="What's on your mind?" required></textarea></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary modal-cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </div>
+      </form>
+      <div class="form-success"><p>&#10003; Message sent! Thank you for reaching out.</p></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
