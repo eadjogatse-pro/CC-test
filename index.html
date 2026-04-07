@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Your Name — Personal Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Mobile hamburger -->
   <button class="hamburger" aria-label="Open menu">&#9776;</button>
   <div class="sidebar-overlay"></div>
 
@@ -17,41 +19,58 @@
     <!-- ===== Sidebar ===== -->
     <aside class="sidebar">
       <div class="sidebar-header">
+        <div class="logo-mark">Y</div>
         <h1><a href="index.html">Your Name</a></h1>
       </div>
 
       <nav class="nav-section">
         <a class="nav-item active" href="index.html" data-key="1">
-          Home <span class="key-hint">1</span>
+          <span class="nav-icon">&#9679;</span> Home <span class="key-hint">1</span>
         </a>
         <a class="nav-item" href="about.html" data-key="2">
-          About <span class="key-hint">2</span>
+          <span class="nav-icon">&#9906;</span> About <span class="key-hint">2</span>
         </a>
         <a class="nav-item" href="essays.html" data-key="3">
-          Essays <span class="key-hint">3</span>
+          <span class="nav-icon">&#9998;</span> Essays <span class="key-hint">3</span>
         </a>
         <a class="nav-item" href="ideas.html" data-key="4">
-          Portfolio Ideas <span class="key-hint">4</span>
+          <span class="nav-icon">&#9670;</span> Portfolio Ideas <span class="key-hint">4</span>
         </a>
         <a class="nav-item" href="bookshelf.html" data-key="5">
-          Bookshelf <span class="key-hint">5</span>
+          <span class="nav-icon">&#128218;</span> Bookshelf <span class="key-hint">5</span>
         </a>
       </nav>
 
       <nav class="nav-section">
         <span class="nav-section-label">Resources</span>
-        <a class="nav-item" href="#">Music</a>
-        <a class="nav-item" href="#">Videos</a>
-        <a class="nav-item" href="#">Podcasts</a>
-        <a class="nav-item" href="#">Learning</a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#9835;</span> Music <span class="key-hint">6</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#9654;</span> Videos <span class="key-hint">7</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#127908;</span> Podcasts <span class="key-hint">8</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#8734;</span> Learning <span class="key-hint">9</span>
+        </a>
       </nav>
 
       <nav class="nav-section">
         <span class="nav-section-label">Stay in touch</span>
-        <a class="nav-item" href="#" data-contact>&#9993; Contact</a>
-        <a class="nav-item" href="#">Newsletter</a>
-        <a class="nav-item" href="#">Twitter</a>
-        <a class="nav-item" href="#">LinkedIn</a>
+        <a class="nav-item" href="#" data-contact>
+          <span class="nav-icon">&#9993;</span> Contact <span class="key-hint">/</span>
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#10138;</span> Newsletter
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#10138;</span> Twitter
+        </a>
+        <a class="nav-item" href="#">
+          <span class="nav-icon">&#10138;</span> LinkedIn
+        </a>
       </nav>
 
       <div class="theme-switcher">
@@ -68,111 +87,119 @@
       <section class="hero">
         <h2 class="hero-tagline">Mapping the <em>architecture</em> of compounding human potential.</h2>
         <p class="hero-bio">
-          Welcome to my personal site. I write about ideas, people, and the future.
-          Currently exploring the intersections of technology, education, and creative expression.
-          Based in <strong>Your City</strong>.
+          Welcome. I'm a writer, thinker, and builder exploring ideas at the intersection of technology, creativity, and human flourishing. I publish essays, curate a bookshelf, and share the ideas I find worth spreading.
         </p>
       </section>
 
-      <!-- Focus Areas -->
-      <section class="focus-areas">
-        <h2>What I'm Focused On</h2>
-        <ul class="focus-list">
-          <li>
-            <span class="arrow">&rarr;</span>
-            Identifying and supporting early-stage founders building meaningful companies
-          </li>
-          <li>
-            <span class="arrow">&rarr;</span>
-            Writing about technology, strategy, and the forces shaping our future
-          </li>
-          <li>
-            <span class="arrow">&rarr;</span>
-            Integrating AI tools into daily creative and professional workflows
-          </li>
-          <li>
-            <span class="arrow">&rarr;</span>
-            Building an interactive knowledge management system for lifelong learning
-          </li>
-          <li>
-            <span class="arrow">&rarr;</span>
-            Curating a reading list that bridges history, philosophy, and innovation
-          </li>
-        </ul>
-      </section>
-
-      <!-- Featured Cards -->
-      <section class="featured-grid">
-        <!-- Essay Spotlight -->
-        <div data-rotate>
-          <a class="featured-card" href="essays.html">
-            <div class="card-label">&#9998; Essay Spotlight</div>
-            <div class="card-title">The Architecture of Great Teams</div>
-            <div class="card-desc">Why the best companies are built by people who complement each other's weaknesses, not mirror each other's strengths.</div>
-            <div class="card-meta">March 2026</div>
-          </a>
-          <a class="featured-card" href="essays.html">
-            <div class="card-label">&#9998; Essay Spotlight</div>
-            <div class="card-title">Building in Public</div>
-            <div class="card-desc">The surprising advantages of sharing your process, failures, and learnings as you build something new.</div>
-            <div class="card-meta">February 2026</div>
-          </a>
-          <a class="featured-card" href="essays.html">
-            <div class="card-label">&#9998; Essay Spotlight</div>
-            <div class="card-title">Lessons from the Long Game</div>
-            <div class="card-desc">What decades of compounding effort teach us about patience, persistence, and the power of showing up.</div>
-            <div class="card-meta">January 2026</div>
-          </a>
-        </div>
-
-        <!-- Portfolio Idea Spotlight -->
-        <div data-rotate>
-          <a class="featured-card" href="ideas.html">
-            <div class="card-label">&#128161; Idea Spotlight</div>
-            <div class="card-title">Capital Allocation</div>
-            <div class="card-desc">How the best allocators think about deploying resources across time, risk, and opportunity.</div>
-            <div class="card-meta">6 essays</div>
-          </a>
-          <a class="featured-card" href="ideas.html">
-            <div class="card-label">&#128161; Idea Spotlight</div>
-            <div class="card-title">Technological Innovation</div>
-            <div class="card-desc">Exploring the patterns behind breakthrough technologies and the people who create them.</div>
-            <div class="card-meta">8 essays</div>
-          </a>
-          <a class="featured-card" href="ideas.html">
-            <div class="card-label">&#128161; Idea Spotlight</div>
-            <div class="card-title">Historical Futurism</div>
-            <div class="card-desc">Using the lens of history to understand the trajectory of technology and society.</div>
-            <div class="card-meta">5 essays</div>
-          </a>
-        </div>
-      </section>
-
-      <!-- Epigraph Carousel -->
-      <section class="epigraph-section">
+      <!-- Inline Quote Carousel -->
+      <div class="inline-quote">
         <div class="epigraph-carousel">
           <div class="epigraph active">
             <blockquote>&ldquo;The best time to plant a tree was twenty years ago. The second best time is now.&rdquo;</blockquote>
-            <div class="attribution">&mdash; Chinese Proverb</div>
+            <div class="attribution">Chinese Proverb</div>
           </div>
           <div class="epigraph">
             <blockquote>&ldquo;We are what we repeatedly do. Excellence, then, is not an act, but a habit.&rdquo;</blockquote>
-            <div class="attribution">&mdash; Will Durant</div>
+            <div class="attribution">Will Durant</div>
           </div>
           <div class="epigraph">
             <blockquote>&ldquo;The only way to do great work is to love what you do.&rdquo;</blockquote>
-            <div class="attribution">&mdash; Steve Jobs</div>
+            <div class="attribution">Steve Jobs</div>
           </div>
         </div>
-        <div class="carousel-dots">
-          <button class="carousel-dot active" aria-label="Quote 1"></button>
-          <button class="carousel-dot" aria-label="Quote 2"></button>
-          <button class="carousel-dot" aria-label="Quote 3"></button>
+      </div>
+      <div class="inline-quote-nav">
+        <button class="quote-dot carousel-dot active" aria-label="Quote 1"></button>
+        <button class="quote-dot carousel-dot" aria-label="Quote 2"></button>
+        <button class="quote-dot carousel-dot" aria-label="Quote 3"></button>
+      </div>
+
+      <div style="height: 36px;"></div>
+
+      <!-- Focus -->
+      <div class="info-row">
+        <div class="info-label">Focus</div>
+        <div class="info-content">
+          <ul class="focus-list">
+            <li><span class="arrow">&rarr;</span> Identifying and supporting early-stage founders building the future I want to live in.</li>
+            <li><span class="arrow">&rarr;</span> Writing <em>Essays Worth Reading</em>, a weekly series on strategy and innovation.</li>
+            <li><span class="arrow">&rarr;</span> Weaving AI into every aspect of my creative and professional work.</li>
+            <li><span class="arrow">&rarr;</span> Building a personal knowledge system I've spent years cataloguing.</li>
+            <li><span class="arrow">&rarr;</span> Curating a reading list that bridges history, philosophy, and innovation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Background -->
+      <div class="info-row">
+        <div class="info-label">Background</div>
+        <div class="info-content">
+          <div class="background-inline">
+            <span>Writer</span><span>Builder</span><span>Investor</span><span>Former Founder</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Featured Section ===== -->
+      <section class="featured-section">
+        <h2 class="featured-heading">Featured</h2>
+
+        <!-- Essay Spotlight -->
+        <div class="featured-item">
+          <div class="featured-label"><span class="label-icon">&#9998;</span> Essay Spotlight</div>
+          <div data-rotate>
+            <a class="essay-spotlight" href="essays.html">
+              <div class="essay-spotlight-icon">&#128302;</div>
+              <div class="essay-spotlight-body">
+                <div class="essay-spotlight-title">The Architecture of Great Teams</div>
+                <div class="essay-spotlight-desc">Why the best companies are built by people who complement each other's weaknesses, not mirror each other's strengths.</div>
+                <div class="essay-spotlight-meta">March 15, 2026<span class="meta-sep">&middot;</span>Essay</div>
+              </div>
+            </a>
+            <a class="essay-spotlight" href="essays.html">
+              <div class="essay-spotlight-icon">&#128218;</div>
+              <div class="essay-spotlight-body">
+                <div class="essay-spotlight-title">Building in Public</div>
+                <div class="essay-spotlight-desc">The surprising advantages of sharing your process, failures, and learnings as you build something new.</div>
+                <div class="essay-spotlight-meta">February 28, 2026<span class="meta-sep">&middot;</span>Essay</div>
+              </div>
+            </a>
+            <a class="essay-spotlight" href="essays.html">
+              <div class="essay-spotlight-icon">&#9201;</div>
+              <div class="essay-spotlight-body">
+                <div class="essay-spotlight-title">Lessons from the Long Game</div>
+                <div class="essay-spotlight-desc">What decades of compounding effort teach us about patience, persistence, and the power of showing up.</div>
+                <div class="essay-spotlight-meta">January 20, 2026<span class="meta-sep">&middot;</span>Essay</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Idea Spotlight -->
+        <div class="featured-item">
+          <div class="featured-label"><span class="label-icon">&#9670;</span> Portfolio Idea</div>
+          <div data-rotate>
+            <a class="idea-spotlight" href="ideas.html">
+              <div class="idea-spotlight-title">Company Building</div>
+              <div class="idea-spotlight-tagline">The architecture of organizational excellence</div>
+              <div class="idea-spotlight-desc">How enduring companies are built — from founding teams and culture to operational systems and incentive design. Lessons drawn from the institutions that have stood the test of time.</div>
+            </a>
+            <a class="idea-spotlight" href="ideas.html">
+              <div class="idea-spotlight-title">Historical Futurism</div>
+              <div class="idea-spotlight-tagline">The past as prologue</div>
+              <div class="idea-spotlight-desc">Using the lens of history to understand the trajectory of technology and society. What rhymes, what repeats, and what's truly unprecedented about our moment.</div>
+            </a>
+            <a class="idea-spotlight" href="ideas.html">
+              <div class="idea-spotlight-title">Capital Allocation</div>
+              <div class="idea-spotlight-tagline">The art of deploying resources wisely</div>
+              <div class="idea-spotlight-desc">How the best allocators think about deploying resources across time, risk, and opportunity. Lessons from history's greatest capital allocators.</div>
+            </a>
+          </div>
         </div>
       </section>
 
       <footer class="site-footer">
-        Design inspired by <a href="https://sj.land" target="_blank" rel="noopener">sj.land</a>
+        Design inspired by <a href="https://sj.land" target="_blank" rel="noopener">sj.land</a> &middot; Built with care
       </footer>
     </main>
   </div>
